@@ -1,0 +1,3 @@
+<?php $pageTitle="About College"; require "includes/header.php"; ?>
+<h1>About Government College</h1><div class="panel"><p>Government College is committed to accessible, high-quality education and the all-round development of students.</p><h3>Our Vision</h3><p>To nurture knowledgeable, responsible and capable citizens.</p><h3>Our Mission</h3><p>To support academic growth through teaching, practical learning and community engagement.</p><p class="muted">Please replace this sample content with verified college history, affiliation, address and official details.</p></div>
+<?php require "includes/footer.php"; ?>

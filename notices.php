@@ -1,0 +1,3 @@
+<?php require "config/database.php";$pageTitle="Notices";require "includes/header.php";$notices=$pdo->query("SELECT title,body,created_at FROM notices ORDER BY created_at DESC")->fetchAll(); ?>
+<h1>Notice Board</h1><?php if(!$notices): ?><div class="panel">No notices have been published yet.</div><?php endif; ?><?php foreach($notices as $n): ?><article class="card"><h3><?= htmlspecialchars($n["title"]) ?></h3><p><?= nl2br(htmlspecialchars($n["body"])) ?></p><small class="muted"><?= htmlspecialchars($n["created_at"]) ?></small></article><?php endforeach; ?>
+<?php require "includes/footer.php"; ?>

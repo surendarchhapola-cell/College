@@ -1,0 +1,5 @@
+<?php $pageTitle="Home"; require "includes/header.php"; ?>
+<section class="hero"><h1>Welcome to Government College</h1><p>Learn, lead and shape your future. Explore quality education, academic programmes and campus opportunities.</p><a class="btn" href="admission.php">Apply for Admission</a> <a class="btn secondary" href="courses.php">Explore Courses</a></section>
+<div class="grid"><section class="card"><h3>Academic Excellence</h3><p>Dedicated faculty and student-focused learning.</p></section><section class="card"><h3>Admissions</h3><p>Submit your student registration online.</p><a href="register.php">Register now →</a></section><section class="card"><h3>Campus Notices</h3><p>Read the latest college announcements.</p><a href="notices.php">View notices →</a></section></div>
+<section class="panel"><h2>Principal's Message</h2><p>Welcome to Government College. Our aim is to provide an inclusive learning environment that encourages curiosity, integrity and achievement.</p></section>
+<?php require "includes/footer.php"; ?>
